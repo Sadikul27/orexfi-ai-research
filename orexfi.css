@@ -1,0 +1,59 @@
+.orexfi-app,.orexfi-shell{--onavy:#14233d;--oblue:#356df3;--omuted:#68778e;color:var(--onavy);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.orexfi-app{max-width:1100px;margin:32px auto}
+.orexfi-heading{max-width:760px;margin-bottom:28px}
+.orexfi-eyebrow{color:var(--oblue);font-size:11px;font-weight:800;letter-spacing:.14em}
+.orexfi-heading h2{margin:10px 0;color:var(--onavy);font-size:clamp(30px,5vw,46px);line-height:1.12;letter-spacing:-.04em}
+.orexfi-heading p,.orexfi-welcome p{color:var(--omuted);font-size:16px;line-height:1.65}
+.orexfi-form,.orexfi-login-notice,.orexfi-result-wrap,.orexfi-history-box{padding:24px;border:1px solid #e3eaf3;border-radius:16px;background:#fff;box-shadow:0 10px 30px rgba(20,35,61,.045)}
+.orexfi-form label{display:block;margin:0 0 8px;font-size:13px;font-weight:700}
+.orexfi-form select,.orexfi-form textarea{display:block;width:100%;margin:0 0 18px;padding:13px 14px;border:1px solid #dce4ef;border-radius:9px;background:#fff;color:#182840;font:inherit;box-sizing:border-box}
+.orexfi-form textarea{min-height:125px;resize:vertical;line-height:1.6}
+.orexfi-form select:focus,.orexfi-form textarea:focus{outline:2px solid rgba(53,109,243,.15);border-color:var(--oblue)}
+.orexfi-form-footer{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.orexfi-form-footer span{color:var(--omuted);font-size:11px}
+.orexfi-form button,.orexfi-login-notice a,.orexfi-primary-link{display:inline-flex;align-items:center;gap:9px;padding:12px 17px;border:0;border-radius:9px;background:var(--oblue);color:#fff;font-weight:700;text-decoration:none;cursor:pointer}
+.orexfi-form button:disabled{opacity:.6;cursor:wait}
+.orexfi-status{min-height:22px;margin:12px 2px;color:var(--omuted);font-size:13px}
+.orexfi-result-wrap{margin-top:14px}
+.orexfi-result-title,.orexfi-section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.orexfi-result-title h3{margin:0;font-size:20px}
+.orexfi-result-title button,.orexfi-quiet-button{padding:8px 12px;border:1px solid #dce4ef;border-radius:8px;background:#fff;color:var(--onavy);cursor:pointer}
+.orexfi-result{margin-top:18px;white-space:pre-wrap;overflow-wrap:anywhere;color:#2b3b53;line-height:1.75}
+.orexfi-disclaimer{margin-top:18px;color:var(--omuted);font-size:11px}
+.orexfi-login-notice p{color:var(--omuted)}
+.orexfi-shell{display:grid;grid-template-columns:238px minmax(0,1fr);max-width:1440px;min-height:760px;margin:18px auto;border:1px solid #e5ebf3;border-radius:18px;overflow:hidden;background:#f7f9fc}
+.orexfi-sidebar{display:flex;flex-direction:column;padding:25px 16px;background:#fff;border-right:1px solid #e7edf5}
+.orexfi-brand{display:flex;align-items:center;gap:10px;margin:0 8px 42px;color:#14233d;text-decoration:none;font-size:25px;font-weight:850;letter-spacing:-1.5px}
+.orexfi-brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#356df3;color:#fff;font-size:20px}
+.orexfi-side-label{margin:0 10px 12px;color:#9aa6b7;font-size:10px;font-weight:800;letter-spacing:.13em}
+.orexfi-nav-link{display:flex;align-items:center;gap:12px;margin:2px 0;padding:11px 12px;border-radius:9px;color:#64748b;text-decoration:none;font-size:13px;font-weight:600}
+.orexfi-nav-link:hover,.orexfi-nav-link.is-active{background:#edf3ff;color:#2e65e8}
+.orexfi-sidebar-bottom{margin-top:auto}
+.orexfi-main{min-width:0;padding:25px 30px}
+.orexfi-topbar{display:flex;align-items:center;justify-content:space-between;padding-bottom:20px;border-bottom:1px solid #e8edf4;color:#91a0b3;font-size:10px;font-weight:800;letter-spacing:.13em}
+.orexfi-user-chip{padding:8px 12px;border:1px solid #e3eaf3;border-radius:30px;color:#40516b;font-size:12px;letter-spacing:0}
+.orexfi-welcome{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:32px 0 25px}
+.orexfi-welcome h1{margin:9px 0 5px;color:#14233d;font-size:clamp(25px,3vw,34px);letter-spacing:-.04em}
+.orexfi-welcome p{margin:0}
+.orexfi-primary-link{white-space:nowrap;font-size:12px}
+.orexfi-stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.orexfi-stat-card{padding:18px;border:1px solid #e5ebf3;border-radius:12px;background:#fff}
+.orexfi-stat-card span{display:block;color:#8a98aa;font-size:9px;font-weight:800;letter-spacing:.1em}
+.orexfi-stat-card strong{display:block;margin:10px 0 4px;color:#172944;font-size:24px}
+.orexfi-stat-card small{color:#8290a3;font-size:11px}
+.orexfi-dashboard-section{padding-top:32px;scroll-margin-top:20px}
+.orexfi-section-heading{margin-bottom:14px}
+.orexfi-section-heading h2{margin:6px 0 0;color:#172944;font-size:21px;letter-spacing:-.03em}
+.orexfi-dashboard-section .orexfi-form{box-shadow:none}
+.orexfi-history-box{padding:0;box-shadow:none}
+.orexfi-history-loading,.orexfi-history-empty{padding:20px;color:#8190a4;font-size:13px}
+.orexfi-history-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px 18px;border-bottom:1px solid #edf1f6}
+.orexfi-history-row:last-child{border-bottom:0}
+.orexfi-history-info{display:flex;min-width:0;flex-direction:column;gap:5px}
+.orexfi-history-info strong{overflow:hidden;color:#273951;font-size:13px;text-overflow:ellipsis;white-space:nowrap}
+.orexfi-history-info span{color:#8a98aa;font-size:10px}
+.orexfi-view-report{flex-shrink:0;padding:8px 11px;border:1px solid #dce6f7;border-radius:8px;background:#f7f9ff;color:#356df3;font-size:11px;font-weight:700;cursor:pointer}
+.orexfi-history-view{padding:20px;border-top:1px solid #e7edf5;background:#fbfcff}
+.orexfi-footer{padding:28px 0 8px;color:#9aa6b7;font-size:11px}
+@media(max-width:850px){.orexfi-shell{grid-template-columns:1fr}.orexfi-sidebar{padding:14px;flex-direction:row;align-items:center;gap:8px;border-right:0;border-bottom:1px solid #e7edf5;overflow-x:auto}.orexfi-brand{margin:0 15px 0 0;font-size:22px}.orexfi-brand-mark{width:30px;height:30px}.orexfi-side-label,.orexfi-sidebar-bottom{display:none}.orexfi-nav-link{flex-shrink:0;margin:0;padding:9px}.orexfi-main{padding:20px 16px}}
+@media(max-width:560px){.orexfi-stat-grid{grid-template-columns:1fr}.orexfi-welcome{align-items:flex-start;flex-direction:column}.orexfi-form,.orexfi-login-notice,.orexfi-result-wrap{padding:17px}.orexfi-form-footer{align-items:stretch;flex-direction:column}.orexfi-form button{justify-content:center}.orexfi-history-row{align-items:flex-start}.orexfi-history-info strong{white-space:normal}}
